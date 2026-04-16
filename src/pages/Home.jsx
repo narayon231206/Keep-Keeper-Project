@@ -16,7 +16,7 @@ const Home = () => {
   }, [])
 
   if (loading)
-    return <div className="h-screen flex items-center justify-center">Loading Animation...</div>
+    return <div className="h-screen flex items-center justify-center"><span className="loading loading-spinner loading-xl h-20"></span></div>
 
   return (
     <div className="pb-20 bg-white">
