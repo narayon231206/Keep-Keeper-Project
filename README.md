@@ -1,16 +1,1 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+KeenKeeper হলো একটি আধুনিক ফ্রেন্ডশিপ ম্যানেজমেন্ট ওয়েব অ্যাপ্লিকেশন, যা আমাদের ব্যস্ত জীবনের মাঝেও বন্ধুদের সাথে যোগাযোগ বজায় রাখতে সাহায্য করে। এই অ্যাপটির মাধ্যমে আমরা আমাদের বন্ধুদের সাথে শেষ কবে কথা হয়েছে, পরবর্তী কবে যোগাযোগ করা প্রয়োজন এবং আমাদের বন্ধুত্বের বর্তমান অবস্থা (On-track/Overdue) সহজেই ট্র্যাক করতে পারবে। এটি মূলত (React ,Tailwind CSS , toastify,daisyui,React icon ,lusid icon,router) দিয়ে তৈরি একটি ইউজার-ফ্রেন্ডলি প্ল্যাটফর্ম, যা আমাদের সামাজিক সম্পর্কগুলোকে আরও মজবুত করতে এবং নিয়মিত যোগাযোগ নিশ্চিত করতে ডিজাইন করা হয়েছে।
